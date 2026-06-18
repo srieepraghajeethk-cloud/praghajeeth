@@ -1,0 +1,6 @@
+{
+  "name": "Tamil Nadu Weather Intelligence",
+  "description": "An interactive, AI-powered weather forecasting and agricultural advisory platform covering all 38 districts of Tamil Nadu, with comprehensive dual-language (Tamil and English) support, real-time heatwave and cyclone alerts, and deep predictive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
